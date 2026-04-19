@@ -117,7 +117,7 @@ cd client && npm run dev
 ## 项目结构
 
 ```
-ProjectManager/
+PlanBoard/
 ├── client/                      # 前端
 │   ├── src/
 │   │   ├── api/                 # API 客户端
