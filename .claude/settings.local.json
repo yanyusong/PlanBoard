@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:zhuanlan.zhihu.com)",
+      "WebFetch(domain:claude.com)",
+      "Bash(mkdir -p /Users/yys/.claude/skills)",
+      "Bash(cp -r /tmp/superpowers/skills/* /Users/yys/.claude/skills/)",
+      "Bash(cp *)",
+      "Bash(python3 -c ' *)",
+      "Bash(sips -s format png /var/folders/yy/m0ky0yq10_l3j5256rchtlgc0000gn/T/waveterm-3737908175/waveterm_paste_1776606130748_ctsmfv.heic --out /tmp/sketch1.png)",
+      "Bash(sips -s format png /var/folders/yy/m0ky0yq10_l3j5256rchtlgc0000gn/T/waveterm-1270186189/waveterm_paste_1776606131056_u5utqo.heic --out /tmp/sketch2.png)",
+      "Bash(sips -Z 1200 /tmp/sketch1.png --out /tmp/sketch1_small.png)",
+      "Bash(sips -Z 1200 /tmp/sketch2.png --out /tmp/sketch2_small.png)",
+      "Bash(sips -Z 800 /tmp/sketch1.png --out /tmp/sketch1_view.png)",
+      "Bash(sips -Z 800 /tmp/sketch2.png --out /tmp/sketch2_view.png)",
+      "Bash(sips -s format jpeg -s formatOptions 60 /tmp/sketch1_view.png --out /tmp/sketch1_view.jpg)",
+      "Bash(sips -s format jpeg -s formatOptions 60 /tmp/sketch2_view.png --out /tmp/sketch2_view.jpg)",
+      "Bash(sips -Z 600 /tmp/sketch1.png --out /tmp/sketch1_t.jpg -s format jpeg -s formatOptions 50)",
+      "Bash(sips -Z 600 /tmp/sketch2.png --out /tmp/sketch2_t.jpg -s format jpeg -s formatOptions 50)",
+      "Bash(npm install *)",
+      "Bash(npm create *)",
+      "Bash(node src/index.js)",
+      "Bash(curl -s http://localhost:3001/api/projects)",
+      "Bash(curl -s http://localhost:3001/api/tasks)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl *)",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "Bash(python3 -c \"import sys,json; data=json.load\\(sys.stdin\\); print\\(f'Total tasks: {len\\(data\\)}'\\); print\\(json.dumps\\(data[0], ensure_ascii=False, indent=2\\)\\)\")",
+      "Bash(node -e \"import\\('./src/index.js'\\)\")",
+      "Bash(kill %1)",
+      "Bash(lsof -ti:3001)",
+      "Bash(xargs kill *)",
+      "Bash(node *)",
+      "Bash(sqlite3 *)"
+    ]
+  }
+}
